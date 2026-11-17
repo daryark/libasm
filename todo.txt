@@ -1,0 +1,11 @@
+✅
+❌
+
+1. Understand computer architectures(variations), which sets of machine instructions they have ❌
+CPU families (ex: x86, x86-64, ARM, MIPS, RISC-V) ❌
+1.1. x86 ❌
+1.2. x86-64 ❌
+1.3. ARM ❌ 
+1.4. MIPS ❌ 
+1.5. RISC-V ❌
+2. Understand which assemblers/syntaxises they have ❌ 
