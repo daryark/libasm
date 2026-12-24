@@ -3,9 +3,17 @@
 
 1. Understand computer architectures(variations), which sets of machine instructions they have ❌
 CPU families (ex: x86, x86-64, ARM, MIPS, RISC-V) ❌
-1.1. x86 ❌
-1.2. x86-64 ❌
-1.3. ARM ❌ 
+1.1. x86 ✅
+1.2. x86-64 ✅
+1.3. ARM ✅ 
 1.4. MIPS ❌ 
-1.5. RISC-V ❌
-2. Understand which assemblers/syntaxises they have ❌ 
+1.5. RISC-V ✅
+2. Understand which assemblers/syntaxises they have in general ✅
+3. Write first test program in NASM ❌ 
+4. Add Makefile instructions ❌ 
+5. ft_strlen ❌
+5.1. ft_strlen tests ❌
+6. ft_strcpy ❌
+6.1. ft_strcpy tests ❌
+7. ft_strcmp ❌
+7.1. ft_strcmp tests ❌
